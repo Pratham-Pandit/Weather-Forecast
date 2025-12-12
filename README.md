@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Weather Forecast Application (Spring Boot)
 
 Simple Weather Forecast application using Spring Boot and Thymeleaf that fetches real-time weather and a 5-day forecast from OpenWeatherMap.
